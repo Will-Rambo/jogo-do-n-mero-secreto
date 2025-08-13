@@ -1,0 +1,72 @@
+body {
+  background-image: url("console.png");
+  background-size: cover; /* cobre toda a tela */
+  background-position: center; /* centraliza a imagem */
+  background-repeat: no-repeat; /* evita repetição */
+  height: 100vh; /* altura total da tela */
+  margin: 0; /* remove margens padrão */
+  font-family: Arial, sans-serif;
+  color: rgb(102, 20, 255); /* para o texto aparecer sobre o fundo */
+  text-align: center;
+  margin-top: 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.box {
+  background-color: rgba(252, 255, 58, 0.8);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  max-width: 400px;
+  width: 90%; /* para adaptar no celular */
+
+  /* Sombra leve para destaque */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+input,
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.box.acertou {
+  background-color: rgba(34, 202, 0, 0.8);;
+  color: white;
+  transition: background-color 0.5s ease;
+}
